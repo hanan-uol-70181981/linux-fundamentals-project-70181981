@@ -1,0 +1,2 @@
+*/5 * * * * /home/hanan/linux-fundamentals-project-70181981/scripts/healthcheck.sh >> /home/hanan/linux-fundamentals-project-70181981/cron.log 2>&1
+0 2 * * * /home/hanan/linux-fundamentals-project-70181981/scripts/backup.sh >> /home/hanan/linux-fundamentals-project-70181981/cron.log 2>&1
