@@ -1,0 +1,13 @@
+total 52K
+-rw-rw-r-- 1 hanan hanan 1.4K Dec 19 18:19 backup-20261219-181921.tar.gz
+-rw-rw-r-- 1 hanan hanan  21K Dec 19 14:08 site-2026-12-19-1408.tar.gz
+-rw-rw-r-- 1 hanan hanan  21K Dec 19 14:13 site-2026-12-19-1413.tar.gz
+site/
+site/index.html
+site/about.html
+site/projects.html
+site/contact.html
+site/health.txt
+site/style.css
+site/images/
+site/images/profile.jpg
